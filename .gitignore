@@ -2,10 +2,6 @@
 data/mtsamples.csv
 data/cleaned_data.csv
 
-# Model weights
-data/baseline_model.pth
-data/attention_model.pth
-
 # Python environment & cache
 __pycache__/
 *.pyc
