@@ -1,0 +1,18 @@
+# Datasets
+data/mtsamples.csv
+data/cleaned_data.csv
+
+# Model weights
+data/baseline_model.pth
+data/attention_model.pth
+
+# Python environment & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+
+# User generated files
+data/clinical_analysis_report.pdf

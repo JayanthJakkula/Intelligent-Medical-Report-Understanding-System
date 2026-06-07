@@ -1,0 +1,16 @@
+{
+    "class_to_idx": {
+        "Cardiology": 0,
+        "Neurology": 1,
+        "Orthopedics": 2,
+        "Radiology": 3,
+        "Dermatology": 4
+    },
+    "idx_to_class": {
+        "0": "Cardiology",
+        "1": "Neurology",
+        "2": "Orthopedics",
+        "3": "Radiology",
+        "4": "Dermatology"
+    }
+}
